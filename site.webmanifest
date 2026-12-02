@@ -2,7 +2,7 @@
   "name": "Easy Facture & Devis",
   "short_name": "Easy Facture",
   "description": "Créez et gérez vos devis et factures.",
-  "start_url": "./EFD.html?intro=done",
+  "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
   "background_color": "#ffffff",

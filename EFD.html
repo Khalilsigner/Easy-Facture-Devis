@@ -9,7 +9,9 @@
 <meta name="theme-color" content="#23769f">
 <title>Devis - Easy Facture &amp; Devis</title>
 <script>
-if (new URLSearchParams(window.location.search).get('intro') === 'done') {
+if (new URLSearchParams(window.location.search).get('intro') === 'done' &&
+    sessionStorage.getItem('efd-intro-complete') === 'true') {
+  sessionStorage.removeItem('efd-intro-complete');
   window.history.replaceState(null, '', window.location.pathname + window.location.hash);
 } else {
   window.location.replace("index.html");
